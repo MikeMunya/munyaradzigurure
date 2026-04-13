@@ -5,7 +5,7 @@ const PROJECTS = [
   {
     title: 'Sekani School Management Software',
     type: 'Web app',
-    image: '/project-image/sekani',
+    image: '/sekani.png',
     liveUrl: 'https://sekani.co.zw/',
     description:
       'Sekani is a comprehensive school management system built to simplify and centralise the daily operations of Zimbabwean academic institutions. The platform handles student enrolment and records management, timetable scheduling, fee tracking, and progress reporting — all accessible through a clean, role-based admin portal. It was built with multi-role access in mind, allowing administrators, teachers, and support staff to each interact with the system according to their specific responsibilities. Sekani was designed from the ground up to be practical, lightweight, and well-suited to the operational realities of schools in Zimbabwe.',

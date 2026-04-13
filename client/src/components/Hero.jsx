@@ -69,7 +69,7 @@ export default function Hero() {
           >
             <div className="gradient-ring w-[320px] h-[320px] lg:w-[380px] lg:h-[380px]">
               <img
-                src="/profile-image"
+                src="/profile-image.jpg"
                 alt="Munyaradzi Mike Gurure"
                 className="w-full h-full rounded-full object-cover border-4 border-dark-900"
               />
